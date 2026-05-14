@@ -20,7 +20,7 @@ A full-stack web application that uses **FastAPI** and **Google Gemini 2.5 Flash
 * **Deployment:** Render (Backend/Frontend)
 
 ## ⚙️ Setup & Installation
-1. **Clone the repo:** `git clone https://github.com/your-username/receipt-ai.git`
+1. **Clone the repo:** `git clone https://github.com/Harish3028/Intern-Ai-Receipt-Assessment.git`
 2. **Install dependencies:** `pip install -r requirements.txt`
 3. **Set Environment Variables:** Create a `.env` file with your `GEMINI_API_KEY` and `GOOGLE_CLIENT_ID`.
 4. **Run locally:** `uvicorn main:app --reload`
